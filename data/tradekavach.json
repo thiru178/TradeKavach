@@ -1,0 +1,436 @@
+{
+  "user": {
+    "id": "user-demo-1",
+    "displayName": "Ananya Sundaram",
+    "preferredLanguage": "en",
+    "virtualBalance": 81880,
+    "dailyTradeLimit": 10,
+    "dailyLossLimit": 5000,
+    "createdAt": "2026-12-17T04:29:27.890Z"
+  },
+  "paperTrades": [
+    {
+      "id": "tr-1",
+      "userId": "user-demo-1",
+      "ticker": "RELIANCE.NS",
+      "side": "BUY",
+      "quantity": 8,
+      "price": 1265,
+      "orderValue": 10120,
+      "realizedPnl": 0,
+      "mood": "Calm",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-22T04:29:27.890Z"
+    },
+    {
+      "id": "tr-2",
+      "userId": "user-demo-1",
+      "ticker": "TCS.NS",
+      "side": "BUY",
+      "quantity": 4,
+      "price": 4040,
+      "orderValue": 16160,
+      "realizedPnl": 0,
+      "mood": "Calm",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-24T04:29:27.890Z"
+    },
+    {
+      "id": "tr-3",
+      "userId": "user-demo-1",
+      "ticker": "TCS.NS",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 4165,
+      "orderValue": 8330,
+      "realizedPnl": 250,
+      "mood": "Calm",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-26T04:29:27.890Z"
+    },
+    {
+      "id": "tr-4",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "side": "BUY",
+      "quantity": 6,
+      "price": 1922,
+      "orderValue": 11532,
+      "realizedPnl": 0,
+      "mood": "Avasaram",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-27T04:29:27.890Z"
+    },
+    {
+      "id": "tr-5",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "side": "SELL",
+      "quantity": 6,
+      "price": 1852,
+      "orderValue": 11112,
+      "realizedPnl": -420,
+      "mood": "Bayam",
+      "warningTriggered": true,
+      "warningAction": "PROCEEDED",
+      "executedAt": "2026-12-27T04:29:27.890Z"
+    },
+    {
+      "id": "tr-6",
+      "userId": "user-demo-1",
+      "ticker": "HDFCBANK.NS",
+      "side": "BUY",
+      "quantity": 6,
+      "price": 1690,
+      "orderValue": 10140,
+      "realizedPnl": 0,
+      "mood": "Calm",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-28T04:29:27.890Z"
+    },
+    {
+      "id": "tr-7",
+      "userId": "user-demo-1",
+      "ticker": "HDFCBANK.NS",
+      "side": "SELL",
+      "quantity": 6,
+      "price": 1758,
+      "orderValue": 10548,
+      "realizedPnl": 408,
+      "mood": "Calm",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-29T04:29:27.890Z"
+    },
+    {
+      "id": "tr-8",
+      "userId": "user-demo-1",
+      "ticker": "ICICIBANK.NS",
+      "side": "BUY",
+      "quantity": 10,
+      "price": 1325,
+      "orderValue": 13250,
+      "realizedPnl": 0,
+      "mood": "Avasaram",
+      "warningTriggered": true,
+      "warningAction": "PROCEEDED",
+      "executedAt": "2026-12-29T04:29:27.890Z"
+    },
+    {
+      "id": "tr-9",
+      "userId": "user-demo-1",
+      "ticker": "ICICIBANK.NS",
+      "side": "SELL",
+      "quantity": 10,
+      "price": 1296,
+      "orderValue": 12960,
+      "realizedPnl": -290,
+      "mood": "Avasaram",
+      "warningTriggered": true,
+      "warningAction": "PROCEEDED",
+      "executedAt": "2026-12-30T02:29:27.890Z"
+    },
+    {
+      "id": "tr-10",
+      "userId": "user-demo-1",
+      "ticker": "ITC.NS",
+      "side": "BUY",
+      "quantity": 20,
+      "price": 454,
+      "orderValue": 9080,
+      "realizedPnl": 0,
+      "mood": "Calm",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-30T10:29:27.890Z"
+    },
+    {
+      "id": "tr-11",
+      "userId": "user-demo-1",
+      "ticker": "ITC.NS",
+      "side": "SELL",
+      "quantity": 20,
+      "price": 469.6,
+      "orderValue": 9392,
+      "realizedPnl": 312,
+      "mood": "Calm",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-30T22:29:27.890Z"
+    },
+    {
+      "id": "tr-12",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "side": "BUY",
+      "quantity": 2,
+      "price": 1900,
+      "orderValue": 3800,
+      "realizedPnl": 0,
+      "mood": "Bayam",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-31T01:29:27.890Z"
+    },
+    {
+      "id": "tr-13",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 1810,
+      "orderValue": 3620,
+      "realizedPnl": -180,
+      "mood": "Bayam",
+      "warningTriggered": false,
+      "warningAction": null,
+      "executedAt": "2026-12-31T02:59:27.890Z"
+    }
+  ],
+  "moodLogs": [
+    {
+      "id": "ml-tr-1",
+      "userId": "user-demo-1",
+      "ticker": "RELIANCE.NS",
+      "mood": "Calm",
+      "note": "BUY 8 shares",
+      "loggedAt": "2026-12-22T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-2",
+      "userId": "user-demo-1",
+      "ticker": "TCS.NS",
+      "mood": "Calm",
+      "note": "BUY 4 shares",
+      "loggedAt": "2026-12-24T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-3",
+      "userId": "user-demo-1",
+      "ticker": "TCS.NS",
+      "mood": "Calm",
+      "note": "SELL 2 shares",
+      "loggedAt": "2026-12-26T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-4",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "mood": "Avasaram",
+      "note": "BUY 6 shares",
+      "loggedAt": "2026-12-27T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-5",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "mood": "Bayam",
+      "note": "SELL 6 shares",
+      "loggedAt": "2026-12-27T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-6",
+      "userId": "user-demo-1",
+      "ticker": "HDFCBANK.NS",
+      "mood": "Calm",
+      "note": "BUY 6 shares",
+      "loggedAt": "2026-12-28T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-7",
+      "userId": "user-demo-1",
+      "ticker": "HDFCBANK.NS",
+      "mood": "Calm",
+      "note": "SELL 6 shares",
+      "loggedAt": "2026-12-29T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-8",
+      "userId": "user-demo-1",
+      "ticker": "ICICIBANK.NS",
+      "mood": "Avasaram",
+      "note": "BUY 10 shares",
+      "loggedAt": "2026-12-29T04:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-9",
+      "userId": "user-demo-1",
+      "ticker": "ICICIBANK.NS",
+      "mood": "Avasaram",
+      "note": "SELL 10 shares",
+      "loggedAt": "2026-12-30T02:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-10",
+      "userId": "user-demo-1",
+      "ticker": "ITC.NS",
+      "mood": "Calm",
+      "note": "BUY 20 shares",
+      "loggedAt": "2026-12-30T10:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-11",
+      "userId": "user-demo-1",
+      "ticker": "ITC.NS",
+      "mood": "Calm",
+      "note": "SELL 20 shares",
+      "loggedAt": "2026-12-30T22:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-12",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "mood": "Bayam",
+      "note": "BUY 2 shares",
+      "loggedAt": "2026-12-31T01:29:27.890Z"
+    },
+    {
+      "id": "ml-tr-13",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "mood": "Bayam",
+      "note": "SELL 2 shares",
+      "loggedAt": "2026-12-31T02:59:27.890Z"
+    }
+  ],
+  "riskWarnings": [
+    {
+      "id": "rw-1",
+      "userId": "user-demo-1",
+      "ticker": "INFY.NS",
+      "ruleTriggered": "REVENGE_TRADE",
+      "warningStyle": "tamil_voice_warning",
+      "messageEn": "Pause! You had a ₹420 loss less than 10 minutes ago.",
+      "messageTa": "கவனிங்க! சற்று முன் ₹420 நஷ்டம் ஆனது. 10 நிமிடம் கழித்து முடிவு செய்யலாமா?",
+      "userAction": "CANCELLED",
+      "reward": 1,
+      "estimatedExposure": 12000,
+      "estimatedSaved": 960,
+      "createdAt": "2026-12-27T04:29:27.890Z"
+    },
+    {
+      "id": "rw-2",
+      "userId": "user-demo-1",
+      "ticker": "ICICIBANK.NS",
+      "ruleTriggered": "OVERTRADING",
+      "warningStyle": "text_warning",
+      "messageEn": "Slow down! You exceeded 5 trades in the past hour.",
+      "messageTa": "கவனிங்க! கடந்த 1 மணி நேரத்தில் 5-க்கும் மேற்பட்ட வர்த்தகங்கள் செய்துவிட்டீர்கள்.",
+      "userAction": "PROCEEDED",
+      "reward": 0,
+      "estimatedExposure": 13250,
+      "estimatedSaved": 0,
+      "createdAt": "2026-12-29T04:29:27.890Z"
+    },
+    {
+      "id": "rw-3",
+      "userId": "user-demo-1",
+      "ticker": "RELIANCE.NS",
+      "ruleTriggered": "REVENGE_TRADE",
+      "warningStyle": "tamil_voice_warning",
+      "messageEn": "Pause! You had a ₹290 loss less than 10 minutes ago.",
+      "messageTa": "கவனிங்க! சற்று முன் ₹290 நஷ்டம் ஆனது. 10 நிமிடம் கழித்து முடிவு செய்யலாமா?",
+      "userAction": "CANCELLED",
+      "reward": 1,
+      "estimatedExposure": 14500,
+      "estimatedSaved": 1160,
+      "createdAt": "2026-12-30T03:29:27.890Z"
+    },
+    {
+      "id": "rw-4",
+      "userId": "user-demo-1",
+      "ticker": "TCS.NS",
+      "ruleTriggered": "OVERTRADING",
+      "warningStyle": "wait_timer_60s",
+      "messageEn": "Slow down! Cooling-off timer started before next order.",
+      "messageTa": "கவனிங்க! அவசர முடிவுகளைத் தவிர்க்க 60 வினாடிகள் காத்திருக்கவும்.",
+      "userAction": "CANCELLED",
+      "reward": 1,
+      "estimatedExposure": 16500,
+      "estimatedSaved": 825,
+      "createdAt": "2026-12-30T16:29:27.890Z"
+    },
+    {
+      "id": "rw-5",
+      "userId": "user-demo-1",
+      "ticker": "HDFCBANK.NS",
+      "ruleTriggered": "REVENGE_TRADE",
+      "warningStyle": "text_warning",
+      "messageEn": "Pause! Recent drawdown detected within 10 minutes.",
+      "messageTa": "கவனிங்க! சற்று முன் நஷ்டம் ஆனதால் மீண்டும் அவசர ஆர்டர் வேண்டாம்.",
+      "userAction": "PROCEEDED",
+      "reward": 0,
+      "estimatedExposure": 9800,
+      "estimatedSaved": 0,
+      "createdAt": "2026-12-30T20:29:27.890Z"
+    }
+  ],
+  "quizScores": [
+    {
+      "id": "qz-1",
+      "userId": "user-demo-1",
+      "lessonId": "stocks-nse-bse",
+      "lessonTitle": "Stocks, NSE & BSE Basics",
+      "beforeScore": 50,
+      "afterScore": 100,
+      "questionsCount": 3,
+      "recordedAt": "2026-12-25T04:29:27.890Z"
+    },
+    {
+      "id": "qz-2",
+      "userId": "user-demo-1",
+      "lessonId": "mutual-funds-sip",
+      "lessonTitle": "Mutual Funds & SIP Discipline",
+      "beforeScore": 50,
+      "afterScore": 67,
+      "questionsCount": 3,
+      "recordedAt": "2026-12-27T04:29:27.890Z"
+    },
+    {
+      "id": "qz-3",
+      "userId": "user-demo-1",
+      "lessonId": "risk-management",
+      "lessonTitle": "Risk Management & Guardrails",
+      "beforeScore": 50,
+      "afterScore": 100,
+      "questionsCount": 3,
+      "recordedAt": "2026-12-29T04:29:27.890Z"
+    },
+    {
+      "id": "qz-4",
+      "userId": "user-demo-1",
+      "lessonId": "fundamental-technical",
+      "lessonTitle": "Fundamental & Technical Analysis",
+      "beforeScore": 33,
+      "afterScore": 67,
+      "questionsCount": 3,
+      "recordedAt": "2026-12-30T04:29:27.890Z"
+    }
+  ],
+  "verificationLogs": [],
+  "banditStats": [
+    {
+      "armName": "text_warning",
+      "pulls": 4,
+      "rewards": 1,
+      "updatedAt": "2026-12-30T20:29:27.890Z"
+    },
+    {
+      "armName": "tamil_voice_warning",
+      "pulls": 5,
+      "rewards": 4,
+      "updatedAt": "2026-12-30T16:29:27.890Z"
+    },
+    {
+      "armName": "wait_timer_60s",
+      "pulls": 4,
+      "rewards": 2,
+      "updatedAt": "2026-12-30T16:29:27.890Z"
+    }
+  ]
+}

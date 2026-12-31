@@ -1,0 +1,6 @@
+{
+  "name": "TradeKavach 2.0",
+  "description": "Educational multi-agent stock market learning, paper trading, behavioural risk guardrails, Tamil voice warnings, bilingual RAG tutor, and self-verification analytics platform for Indian NSE stocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
